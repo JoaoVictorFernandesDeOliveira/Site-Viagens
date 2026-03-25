@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Mundo - Nossos Destinos</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            background-color: #f0f0f0;
+            scroll-behavior: smooth;
+            font-family: Arial, sans-serif;
+        }
+
+        .site-container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f0f0f0;
+        }
+
+        .bloco {
+            width: 100%;
+            line-height: 0;
+            position: relative;
+        }
+
+        .bloco img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        
+        .secao-titulo {
+            text-align: center;
+            padding: 40px 0 20px 0;
+            background-color: #f0f0f0;
+            position: relative;
+        }
+
+        .secao-titulo h1 {
+            color: #1a3c5a; /* Azul Marinho da Home */
+            font-size: 28px;
+            margin: 0;
+            display: inline-block;
+            position: relative;
+        }
+
+        
+        .secao-titulo::before, .secao-titulo::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            width: 30%;
+            height: 1px;
+            background-color: #ccc;
+        }
+        .secao-titulo::before { left: 5%; }
+        .secao-titulo::after { right: 5%; }
+
+        
+        .grid-destinos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px 40px 60px 40px;
+            background-color: #f0f0f0;
+        }
+
+        .card-destino {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card-destino img {
+            width: 100%;
+            height: 220px; 
+            object-fit: cover;
+            display: block;
+        }
+
+        .nome-pais {
+            padding: 20px 10px;
+            font-weight: bold;
+            font-size: 20px;
+            color: #1a3c5a;
+        }
+
+        
+        .btn-voltar {
+            position: absolute;
+            top: 69px;
+            left: -1px;
+            padding: 32px 32px;
+            background: #ff6633; 
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+            border-radius: 5px;
+            z-index: 100;
+            text-transform: uppercase;
+        }
+
+        .btn-voltar:hover {
+            background: #e65c00;
+        }
+
+        #pagina-destinos {
+            display: none;
+        }
+
+        #pagina-destinos:target {
+            display: flex;
+        }
+
+        #pagina-destinos:target ~ #pagina-home {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="pagina-destinos" class="site-container">
+        <section class="bloco">
+            <a href="#" class="btn-voltar">Voltar</a>
+            <img src="5.png">
+        </section>
+        
+        <div class="secao-titulo">
+            <h1>Nossos Destinos</h1>
+        </div>
+
+        
+
+	<div class="grid-destinos">
+            <div class="card-destino">
+                <img src="singapura.png">
+                <div class="nome-pais">Singapura</div>
+            </div>
+
+            <div class="card-destino">
+                <img src="jakarta.png">
+                <div class="nome-pais">Jacarta</div>
+            </div>
+
+            <div class="card-destino">
+                <img src="rj.png">
+                <div class="nome-pais">Rio de Janeiro</div>
+            </div>
+        </div>
+	<div class="grid-destinos">
+            <div class="card-destino">
+                <img src="argentina.png">
+                <div class="nome-pais">Argentina</div>
+            </div>
+
+            <div class="card-destino">
+                <img src="colombia.png">
+                <div class="nome-pais">Colômbia</div>
+            </div>
+
+            <div class="card-destino">
+                <img src="usa.png">
+                <div class="nome-pais">Estados Unidos</div>
+            </div>
+        </div>
+
+        <section class="bloco">
+            <img src="4.png">
+        </section>
+    </div>
+	
+    
+
+<div id="pagina-home" class="site-container">
+        <section class="bloco">
+            <img src="1.png">
+        </section>
+
+        <section class="bloco">
+            <img src="2.png">
+            <a href="#pagina-destinos" style="position: absolute; bottom: 5%; left: 50%; transform: translateX(-50%); width: 220px; height: 60px; display: block; background: rgba(0,0,0,0);"></a>
+        </section>
+
+        <section class="bloco">
+            <img src="3.png">
+        </section>
+
+        <section class="bloco">
+            <img src="4.png">
+        </section>
+    </div>
+
+</body>
+</html>
